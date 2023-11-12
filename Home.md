@@ -1,1 +1,1 @@
-Welcome to Game Design
+The Game Design process of _Princess Cutting Loose_
